@@ -1,0 +1,87 @@
+/* Readable type and a consistent accent treatment across the portfolio. */
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px}
+.hero-linkedin{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid #445b68;border-radius:8px;background:#17242a;color:#b9d9ec;font:600 14px var(--sans)}
+.hero-linkedin:hover{background:#22343d;border-color:#83afc9;color:#e0f3ff}
+.linkedin-icon{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:4px;background:#a9c8e4;color:#14232c;font:800 14px/1 var(--display)}
+.hero-linkedin:focus-visible,.text-link:focus-visible,.button:focus-visible{outline:2px solid var(--coral);outline-offset:4px}
+.topbar nav a,.wordmark{font-size:15px}
+.wordmark{font-weight:700}
+.eyebrow,.section-index,.section-note,.mono,.scroll-cue,.art-top,.art-bottom,.card-meta,.visual-head,.contact-kicker,.footer,.footer-inner>div,.hero-meta,.hero-meta .mono{font-size:12px;line-height:1.5}
+.hero .intro,.about-copy,.about-copy.muted,.toolkit-copy,.contact-bottom p{font-size:16px;line-height:1.7}
+.button,.text-link,.under-link,.filter,.filter span,.contact-phone,.contact-links .contact-resource,.project-select,.scroll-button,.scroll-status{font-size:13px}
+.card-content h3{font-size:23px}
+.card-content p,.education-item p,.education-item div>span{font-size:15px;line-height:1.65}
+.tags span,.education-dates,.language-line,.tool-num,.tool-row>span:nth-child(3),.copy-action,.copy-status{font-size:12px}
+.tool-row b,.education-item h3{font-size:18px}
+.about-stamp,.contact-orbit{font-size:11px}
+.dashboard-collage a span,.dashboard-collage .collage-small span{font-size:10px;letter-spacing:0;padding:5px 7px}
+.screenshot-visual .image-zoom{font-size:11px}
+.studio-heading p,.studio-selectors select,.studio-lead p,.studio-question p,.studio-takeaway,.studio-disclosure,.studio-visual>p,.studio-question h5{font-size:15px;line-height:1.6}
+.studio-status,.studio-status b,.studio-selectors label,.studio-visual-tag,.studio-metric span,.studio-card-label,.studio-questions-heading,.studio-question-number{font-size:12px;line-height:1.5}
+.studio-lead h4{font-size:22px}
+.studio-metric b{font-size:22px}
+.studio-visual figcaption{font-size:13px}
+.studio-selectors select{min-height:42px}
+@media(max-width:850px){
+  .topbar nav a{font-size:13px}
+  .dashboard-collage a span,.dashboard-collage .collage-small span{font-size:9px;padding:4px}
+}
+@media(max-width:620px){
+  .topbar nav a,.wordmark{font-size:12px}
+  .hero-actions{gap:12px 16px}
+  .hero .intro,.about-copy,.about-copy.muted{font-size:15px}
+  .section-note{font-size:11px}
+  .dashboard-collage .collage-small span{font-size:8px}
+  .studio-heading p,.studio-lead p,.studio-question p,.studio-takeaway,.studio-disclosure{font-size:14px}
+}
+
+/* Shape and spacing adjustments for the larger type scale. */
+.hero{column-gap:clamp(26px,4.5vw,64px);row-gap:34px}
+.hero-copy{min-width:0}
+.hero-actions .button,.hero-linkedin{min-height:44px;border-radius:8px}
+.hero-actions .text-link{display:inline-flex;align-items:center;gap:7px;min-height:44px}
+.hero-collage{height:auto;min-height:400px;display:flex;flex-direction:column;border-radius:16px;padding:clamp(18px,2vw,26px)}
+.hero-collage .dashboard-collage{height:auto;aspect-ratio:1.8;min-height:150px;margin:16px 0 0}
+.hero-collage .art-bottom{margin-top:auto;padding-top:12px}
+.hero-collage .dashboard-collage a{border-radius:7px}
+.hero-collage .dashboard-collage .collage-small{right:8px}
+.hero-meta{gap:16px;flex-wrap:wrap}
+.about-stamp{width:132px;height:132px;line-height:1.35;letter-spacing:.06em;flex-shrink:0}
+.contact-orbit{width:138px;height:138px;line-height:1.4;letter-spacing:.07em;right:5%;top:100px}
+.section-heading,.studio-heading{gap:18px}
+.filters{flex-wrap:wrap;gap:10px 23px}
+.filter{padding:10px 2px 13px}
+.project-card{border-radius:14px;overflow:hidden}
+.card-content{display:flex;flex-direction:column;gap:10px;flex:1}
+.card-content h3,.card-content p,.card-content .tags{margin:0}
+.project-card{display:flex;flex-direction:column}
+.project-card.hidden{display:none}
+.card-meta{gap:8px;flex-wrap:wrap}
+.tags{gap:7px}
+.tags span{border-radius:999px;padding:5px 9px}
+.project-select{margin-top:auto;padding:13px 0 2px}
+.ai-insight-studio{border-radius:18px}
+.studio-status{border-radius:999px;white-space:normal}
+.studio-selectors select,.studio-metric,.studio-lead,.studio-question,.studio-visual{border-radius:8px}
+.studio-metrics{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}
+.studio-question{grid-template-columns:24px minmax(0,1fr)}
+.studio-card-label,.studio-questions-heading,.studio-visual figcaption{flex-wrap:wrap}
+.contact-links{position:relative;z-index:1}
+.contact-links .copy-email{border-radius:10px;min-height:44px}
+.footer-inner{height:auto;min-height:67px;gap:16px;flex-wrap:wrap;padding-block:16px}
+@media(max-width:850px){
+  .hero-collage{min-height:330px}
+  .contact-orbit{right:2%;width:110px;height:110px}
+}
+@media(max-width:620px){
+  .hero-collage{min-height:0;width:100%;margin-right:0;padding:16px}
+  .hero-collage .dashboard-collage{min-height:135px;aspect-ratio:1.65}
+  .hero-collage .art-bottom{margin-top:14px}
+  .hero-meta{position:static}
+  .contact-orbit{top:62px;right:4px;width:58px;height:58px;font-size:8px}
+  .contact-section h2{padding-right:48px}
+  .section-heading{display:block}
+  .filters{flex-wrap:nowrap;gap:16px}
+  .studio-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .studio-status{max-width:100%;white-space:normal}
+}

@@ -1,0 +1,22 @@
+.contact-links{display:flex;align-items:flex-start;flex-direction:column;gap:12px;max-width:100%}.contact-links .button{max-width:100%;white-space:normal;overflow-wrap:anywhere}.contact-links .contact-resource{font:9px var(--mono);color:#63685f}.contact-links .contact-resource:hover{color:var(--coral)}
+
+.contact-links .copy-email{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;max-width:100%;padding:11px 13px;border:1px solid #425442;border-radius:9px;background:#1d2a21;color:#d9e6d1;font:500 13px var(--mono);cursor:pointer;text-align:left;overflow-wrap:anywhere}
+.contact-links .copy-email:hover{background:#27372a;border-color:#718568}
+.contact-links .copy-email:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.copy-action{display:inline-flex;align-items:center;gap:5px;color:#b6ca9e;font:11px var(--sans);white-space:nowrap}
+.copy-action svg{width:15px;height:15px}
+.copy-status{color:#b6ca9e;font:11px var(--sans)}
+.copy-status:empty{display:none}
+
+.contact-section .contact-intro{margin:0 0 22px;color:#bdb5c9;font:16px/1.6 var(--sans);max-width:600px}
+.contact-directory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.contact-tile{display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-width:0;padding:18px;border:1px solid #3c324a;border-radius:12px;background:linear-gradient(145deg,#21192d,#17121f)}
+.contact-tile-icon{display:grid;place-items:center;width:36px;height:36px;border:1px solid #594671;border-radius:9px;background:#30223f;color:#ceb5f6;font:700 19px var(--sans)}
+.contact-tile h3{margin:0;color:#f0eaf7;font:600 17px var(--display)}
+.contact-tile .contact-value{font:500 14px/1.5 var(--sans);color:#d1baf6;overflow-wrap:anywhere}
+.contact-tile a:hover{color:#e9dbff;text-decoration:underline}
+.contact-tile .copy-email{padding:6px 9px;border:1px solid #594671;background:#30223f;border-radius:6px;color:#d8c5f5;cursor:pointer}
+.contact-tile .copy-action,.contact-tile-action{color:#c4b0df;font:500 12px var(--sans)}
+.contact-tile .copy-status{color:#c8b4e8}
+@media(max-width:900px){.contact-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.contact-directory{grid-template-columns:1fr}.contact-tile{padding:14px}}

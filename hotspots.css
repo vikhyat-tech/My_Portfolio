@@ -1,0 +1,114 @@
+.hotspot-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:0 0 20px}
+.hotspot-toggle{display:inline-flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid #4b405d;border-radius:8px;background:#211a2d;color:#e4d9f5;font:600 14px var(--sans);cursor:pointer}
+.hotspot-toggle-icon{font:20px/1 var(--sans);color:#c4aeef}
+.hotspot-state{padding:3px 7px;border-radius:5px;background:#342b42;color:#c4b5d8;font:500 11px var(--mono)}
+.hotspot-toggle[aria-pressed="true"]{border-color:#aa92dc;background:#302341}
+.hotspot-toggle[aria-pressed="true"] .hotspot-state{background:#bba5e8;color:#17111f}
+.hotspot-toggle:focus-visible,.hotspot-marker:focus-visible,.hotspot-close:focus-visible{outline:2px solid #d1bcff;outline-offset:3px}
+#hotspotHelp{color:var(--muted);font:13px/1.5 var(--sans)}
+.screenshot-visual.has-hotspots{height:270px;padding:10px;position:relative}
+.hotspot-stage{position:relative;display:block;width:min(100%,calc(248px * var(--image-ratio,1.8)));aspect-ratio:var(--image-ratio,1.8);flex:none}
+.screenshot-visual .hotspot-stage>a{position:absolute;inset:0;width:100%;height:100%;padding:0}
+.hotspot-layer{position:absolute;inset:0;pointer-events:none;z-index:2}
+.hotspot-layer[hidden]{display:none}
+.hotspot-marker{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:30px;height:30px;padding:0;border:2px solid #fff;border-radius:50%;background:#7d56bd;color:white;box-shadow:0 0 0 4px #9e7adb55,0 3px 8px #0008;font:700 12px var(--sans);cursor:pointer;pointer-events:auto}
+.hotspot-marker:hover,.hotspot-marker:focus-visible{background:#59358f;z-index:3}
+.hotspot-dialog{width:min(520px,calc(100% - 32px));max-height:calc(100% - 32px);padding:24px;border:1px solid #544363;border-radius:16px;background:#18131f;color:#eeeaf3;box-shadow:0 20px 70px #0009;overflow:auto}
+.hotspot-dialog::backdrop{background:#08060bbd;backdrop-filter:blur(3px)}
+.hotspot-dialog-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hotspot-dialog-kicker{color:#bea9e9;font:500 11px var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.hotspot-close{width:36px;height:36px;border:1px solid #514360;border-radius:8px;background:#272032;color:#eeeaf3;font:22px/1 var(--sans);cursor:pointer}
+.hotspot-dialog h2{margin:16px 0 8px;font:600 25px/1.2 var(--display);letter-spacing:-.04em}
+.hotspot-dialog p{color:#c3b9cc;font:15px/1.6 var(--sans)}
+.hotspot-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.hotspot-metric{flex:1 1 85px;padding:10px;border:1px solid #423451;border-radius:8px;background:#241a30}
+.hotspot-metric b,.hotspot-metric span{display:block}
+.hotspot-metric b{color:#d2bdf5;font:600 19px var(--display)}
+.hotspot-metric span{margin-top:4px;color:#b9adc6;font:12px var(--sans)}
+.hotspot-takeaway{padding:12px 14px;border-left:3px solid #b59ae6;background:#241b30;border-radius:5px}
+.hotspot-dialog details{margin-top:15px;color:#c3b9cc;font:14px/1.6 var(--sans)}
+.hotspot-dialog summary{cursor:pointer;color:#d5c2f2}
+@media(max-width:620px){
+  .screenshot-visual.has-hotspots{height:220px}
+  .hotspot-stage{width:min(100%,calc(198px * var(--image-ratio,1.8)))}
+  .hotspot-marker{width:26px;height:26px;font-size:11px;box-shadow:0 0 0 3px #9e7adb55,0 3px 8px #0008}
+  .hotspot-dialog{padding:18px}
+}
+
+.hotspot-question-heading{margin-top:18px;padding-top:12px;border-top:1px solid #493b58;color:#c9b5ed;font:500 12px var(--mono);text-transform:uppercase}
+#hotspotQuestions p{margin:10px 0;font-size:14px}
+#hotspotQuestions strong{color:#eeeaf3}
+
+.hotspot-visual-link{display:block;margin:12px 0 16px;padding:8px;background:#100d16;border:1px solid #493b58;border-radius:9px}
+.hotspot-visual-link img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
+.hotspot-visual-link:focus-visible{outline:2px solid #c7b0f2;outline-offset:3px}
+
+.hotspot-dialog{width:min(1100px,calc(100% - 32px));max-width:none;padding:20px 24px}
+.hotspot-dialog h2{margin:8px 0 4px}
+.hotspot-dialog #hotspotCaption{margin:4px 0 12px}
+.hotspot-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:22px;align-items:start}
+.hotspot-visual-link{margin:0;position:sticky;top:0}
+.hotspot-visual-link img{max-height:min(65vh,560px);width:100%;height:auto;object-fit:contain}
+.hotspot-insight-body{min-width:0}
+.hotspot-insight-body .hotspot-metrics{margin:0 0 12px;gap:6px}
+.hotspot-insight-body .hotspot-metric{padding:8px}
+.hotspot-insight-body h3{margin:8px 0 4px;font:600 19px/1.3 var(--display)}
+.hotspot-insight-body p{margin:7px 0;font-size:14px;line-height:1.5}
+.hotspot-insight-body .hotspot-question-heading{margin-top:12px;padding-top:8px}
+@media(max-width:760px){
+  .hotspot-dialog{padding:16px}
+  .hotspot-layout{grid-template-columns:1fr;gap:12px}
+  .hotspot-visual-link{position:static}
+  .hotspot-visual-link img{max-height:32vh}
+}
+
+.studio-hotspot-stage{position:relative;width:100%;aspect-ratio:auto;display:block}
+.studio-hotspot-stage .studio-image-link,.studio-hotspot-stage .studio-full-image{display:block;width:100%;height:auto;max-height:none}
+.hotspot-toggle:disabled{opacity:.5;cursor:not-allowed}
+
+.ai-insight-studio .studio-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.studio-heading .hotspot-toolbar{margin:0 0 0 auto;justify-content:flex-end;flex:none}
+.studio-heading #hotspotHelp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:620px){
+ .ai-insight-studio .studio-heading{display:flex;flex-wrap:wrap}
+ .studio-heading .hotspot-toolbar{margin-left:auto}
+}
+
+/* Insight Studio analysis toggle */
+.studio-heading .hotspot-toggle{
+  position:relative;gap:9px;min-height:42px;padding:6px 8px 6px 13px;
+  border:1px solid #665184;border-radius:999px;
+  background:linear-gradient(135deg,#30223f,#1b1428);
+  color:#eee5fa;box-shadow:0 3px 14px #10091d70,inset 0 1px 0 #ffffff12;
+  font:600 13px var(--sans);transition:border-color .2s,box-shadow .2s,background .2s
+}
+.studio-heading .hotspot-toggle-icon{color:#c7adfa;font-size:20px}
+.studio-heading .hotspot-state{
+  display:inline-flex;align-items:center;gap:5px;padding:5px 9px;
+  border:1px solid #594771;border-radius:999px;background:#30243e;
+  color:#d2c0e9;font:600 11px var(--sans)
+}
+.studio-heading .hotspot-state:before{
+  content:"";width:7px;height:7px;border-radius:50%;background:#9e8daf
+}
+.studio-heading .hotspot-toggle:hover:not(:disabled){
+  border-color:#c1a6f1;box-shadow:0 0 0 3px #a589dc22,0 4px 18px #120b20
+}
+.studio-heading .hotspot-toggle[aria-pressed="true"]{
+  border-color:#b99bea;background:linear-gradient(135deg,#50366d,#30203f)
+}
+.studio-heading .hotspot-toggle[aria-pressed="true"] .hotspot-state{
+  color:#21132e;background:#c9b0f4;border-color:#c9b0f4
+}
+.studio-heading .hotspot-toggle[aria-pressed="true"] .hotspot-state:before{
+  background:#523276;box-shadow:0 0 6px #6f439c80
+}
+.studio-heading .hotspot-toggle:focus-visible{outline:2px solid #d3baff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.studio-heading .hotspot-toggle{transition:none}}
+
+.studio-heading .hotspot-toolbar{display:flex;flex-direction:column;align-items:flex-end;gap:6px;max-width:260px}
+.studio-heading #hotspotHelp{position:static;width:auto;height:auto;overflow:visible;clip-path:none;color:#b6a8c8;font:12px/1.45 var(--sans);text-align:right}
+@media(max-width:620px){
+ .studio-heading .hotspot-toolbar{align-items:flex-start;margin-left:0;max-width:100%}
+ .studio-heading #hotspotHelp{text-align:left}
+}
